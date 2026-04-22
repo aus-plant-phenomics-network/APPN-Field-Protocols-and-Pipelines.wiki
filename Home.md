@@ -5,19 +5,15 @@
   <a href="../CALViS">
     <img src="https://img.shields.io/badge/CALViS-6f901e" />
   </a>
-  &nbsp;&nbsp;
   <a href="../GOBI-%28M350%29">
     <img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" />
   </a>
-  
   <a href="../GOBI-%28IF1200%29">
     <img src="https://img.shields.io/badge/GOBI%20(IF1200)-6f901e" />
   </a>
-  &nbsp;&nbsp;
   <a href="../HIRES">
     <img src="https://img.shields.io/badge/HIRES-6f901e" />
   </a>
-  &nbsp;&nbsp;
   <a href="../M3M">
     <img src="https://img.shields.io/badge/M3M-6f901e" />
   </a>
