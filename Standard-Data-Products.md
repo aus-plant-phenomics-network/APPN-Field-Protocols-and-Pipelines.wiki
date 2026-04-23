@@ -7,7 +7,7 @@ This page provides an overview of the <strong>standard data products</strong> ge
 <hr>
 
 <details>
-  <summary><strong>Guiding principles</strong></summary>
+  <summary><strong> ☝️ Guiding principles</strong></summary>
 
 - Products are generated using standardised, documented pipelines to ensure consistency across platforms and sites.
 - Output formats prioritise accessibility using freely available and open‑source software.
@@ -19,7 +19,7 @@ This page provides an overview of the <strong>standard data products</strong> ge
 <hr>
 
 <details>
-  <summary><strong>Standard LiDAR-derived products</strong></summary>
+  <summary><strong> 🌱 Standard LiDAR-derived products</strong></summary>
 
 <table>
 <tr>
@@ -71,7 +71,7 @@ Typical LiDAR file sizes are based on raw LiDAR logging rates documented in the 
 <hr>
 
 <details>
-  <summary><strong>Standard hyperspectral products</strong></summary>
+  <summary><strong> 🌿 Standard hyperspectral products</strong></summary>
 
 <table>
 <tr>
@@ -117,7 +117,7 @@ Hyperspectral data volumes scale strongly with mission duration, frame period, a
 <hr>
 
 <details>
-  <summary><strong>Standard RGB products</strong></summary>
+  <summary><strong> 🌾 Standard RGB products</strong></summary>
 
 <table>
 <tr>
