@@ -9,7 +9,7 @@ The standard pipelines and the data products they output are detailed below.
 <hr>
 
 <details>
-  <summary><strong>CALViS – Standard Processing Pipeline</strong></summary>
+  <summary><strong> 🌿 CALViS – Standard Processing Pipeline</strong></summary>
 
   <details>
     <summary><strong>LiDAR-derived products</strong></summary>
@@ -55,7 +55,7 @@ The standard pipelines and the data products they output are detailed below.
 <hr>
 
 <details>
-  <summary><strong>GOBI – Standard Processing Pipeline</strong></summary>
+  <summary><strong> 🌱 GOBI – Standard Processing Pipeline</strong></summary>
 
   <details>
     <summary><strong>LiDAR-derived products</strong></summary>
