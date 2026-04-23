@@ -85,3 +85,9 @@ APPN strongly encourages:
 
 _These SOPs underpin APPN’s collective commitment to high-quality, reproducible, and trusted plant phenomics data._
 
+<p align="center">
+  <a href="https://github.com/ORG/REPO">
+    <img src="https://komarev.com/ghpvc/?username=ORG&repo=REPO&label=Repository%20Views&color=6f901e" />
+  </a>
+
+</p>
