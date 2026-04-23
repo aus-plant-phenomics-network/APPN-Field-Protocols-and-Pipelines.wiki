@@ -27,7 +27,7 @@ Welcome to the APPN Standard Operating Procedures (SOPs) Wiki.
 This space provides the **authoritative, version-controlled reference for all APPN-approved operating procedures related to [UAV-based plant phenomics](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/wiki/APPN-UAV-Platforms)**, with a primary focus on field data acquisition, calibration, quality assurance, and reproducibility. These SOPs are designed to support consistent, transparent, and comparable phenotyping outcomes across APPN nodes and partner organisations.
 
 
-## Purpose of this Wiki
+## 🌿 Purpose of this Wiki
 The SOPs hosted here aim to:
 
 * Ensure consistent application of best practice across all standard APPN flights
@@ -39,7 +39,7 @@ The SOPs hosted here aim to:
 All procedures published in this wiki underpin APPN’s commitment to rigorous standards, open science, and FAIR data principles.
 
 
-## Scope
+## 🌿 Scope
 These SOPs apply to:
 
 * Standard APPN UAV operations, including calibration and experimental flights
@@ -48,7 +48,7 @@ These SOPs apply to:
 * Where flights or workflows fall outside standard operating procedures, this wiki defines the minimum documentation and reporting requirements expected to ensure transparency and traceability.
 
 
-## What These SOPs Cover
+## 🌿 What These SOPs Cover
 The SOPs in this wiki collectively cover the full end‑to‑end lifecycle of APPN UAV‑based phenotyping activities. In broad terms, this includes documentation and guidance relating to:
 
 * Planning and preparation for APPN-supported UAV operations, including experimental intent, site readiness, and pre-flight considerations
@@ -60,7 +60,7 @@ The SOPs in this wiki collectively cover the full end‑to‑end lifecycle of AP
 * Quality assurance, error metrics, and reporting, defining minimum checks, uncertainty considerations, and standards for data delivery
 * Individual SOPs may span more than one of these areas, reflecting the integrated nature of field phenomics workflows.
 
-## Governance & Versioning
+## 🌿 Governance & Versioning
 
 * Each SOP is versioned and timestamped
 * Material is reviewed and updated through APPN Field EWG-led governance processes
@@ -68,7 +68,7 @@ The SOPs in this wiki collectively cover the full end‑to‑end lifecycle of AP
 * The most recent version of each SOP should always be used for standard APPN flights
 
 
-## Contribution & Feedback
+## 🌿 Contribution & Feedback
 APPN strongly encourages:
 
 * Openness about challenges and limitations, please use the issues and discussion tabs on this GitHub repository
@@ -76,7 +76,7 @@ APPN strongly encourages:
 * Shared learning to improve protocols over time
 
 
-## Licensing
+## 🌿 Licensing
 
 * Protocols and documentation are released under Creative Commons Attribution 4.0 (CC BY 4.0)
 * Code and pipelines referenced within SOPs are released under the MIT License, unless otherwise stated
