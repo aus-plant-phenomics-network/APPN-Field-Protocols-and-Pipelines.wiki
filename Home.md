@@ -24,7 +24,7 @@
 
 Welcome to the APPN Standard Operating Procedures (SOPs) Wiki.
 
-This space provides the **authoritative, version-controlled reference for all APPN-approved operating procedures related to [UAV-based plant phenomics](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/wiki/APPN-UAV-Platforms)**, with a primary focus on field data acquisition, calibration, quality assurance, and reproducibility. These SOPs are designed to support consistent, transparent, and comparable phenotyping outcomes across APPN nodes and partner organisations.
+This space provides the **authoritative, version-controlled reference for all APPN-approved operating procedures related to [UAV-based plant phenomics](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/wiki/APPN-Field-Platforms)**, with a primary focus on field data acquisition, calibration, quality assurance, and reproducibility. These SOPs are designed to support consistent, transparent, and comparable phenotyping outcomes across APPN nodes and partner organisations.
 
 
 ## 🌿 Purpose of this Wiki
