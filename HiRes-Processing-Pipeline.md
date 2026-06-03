@@ -20,7 +20,7 @@
 
 > 🚧 **Coming soon** — the formal HiRes processing pipeline documentation is
 > still in development. In the meantime, see the
-> [Processing Pipelines](Processing-Pipelines)
+> [Processing Pipelines](Gryfn-Processing-Pipelines)
 > overview and the
 > [HiRes Fieldbook](HiRes-Fieldbook) for sensor-side
 > context.

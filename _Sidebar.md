@@ -32,7 +32,7 @@
 - [Data Folder Structure](Data-Folder-Structure)
 
 ### Processing & Data Products
-- [Processing Pipelines](Processing-Pipelines)
+- [Processing Pipelines](Gryfn-Processing-Pipelines)
 - [M3M Processing Pipeline](M3M-Processing-Pipeline)
 - [HiRes Processing Pipeline](HiRes-Processing-Pipeline)
 

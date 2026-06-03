@@ -23,7 +23,7 @@ formats, and software compatibility. By default, products are delivered in
 available tools**.
 
 For the pipelines that generate these products, see
-[Processing Pipelines](Processing-Pipelines).
+[Processing Pipelines](Gryfn-Processing-Pipelines).
 
 For additional information about all GOBI and CALVIS products see the [Gryfn Documentation](https://gryfn.gitbook.io/gryfn-software/user-manual/new-job)
 

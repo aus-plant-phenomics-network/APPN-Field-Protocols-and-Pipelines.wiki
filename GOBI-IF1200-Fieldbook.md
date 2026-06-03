@@ -476,11 +476,11 @@ Formal paths use the wiki's placeholder syntax; an example follows each.
 
 5. The bundled `.graw` should be saved in the same `T0_raw` folder.
 6. The `.gpro` should be generated using the APPN GPT Pipeline (see the
-   [Processing Pipelines](Processing-Pipelines)
+   [Processing Pipelines](Gryfn-Processing-Pipelines)
    document and the
-   [`Gobi_standard_pipeline_v1.0.yaml`](../../Pipelines/ProcessingPipelines/yaml/Gobi_standard_pipeline_v1.0.yaml)
+   [`Gobi_standard_pipeline_v1.0.yaml`](../../Pipelines/GryfnProcessingPipeline/yaml/Gobi_standard_pipeline_v1.0.yaml)
    in the adjacent
-   [`yaml/`](../../Pipelines/ProcessingPipelines/yaml/) folder) and
+   [`yaml/`](../../Pipelines/GryfnProcessingPipeline/yaml/) folder) and
    stored in the adjacent `T1_proc` folder.
 
    Formal path:

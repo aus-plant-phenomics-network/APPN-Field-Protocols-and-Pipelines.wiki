@@ -18,6 +18,6 @@
 
 > 🚧 **Coming soon** — the formal M3M processing pipeline documentation is
 > still in development. In the meantime, see the
-> [Processing Pipelines](Processing-Pipelines)
+> [Processing Pipelines](Gryfn-Processing-Pipelines)
 > overview and the
 > [M3M Fieldbook](M3M-Fieldbook) for sensor-side context.
