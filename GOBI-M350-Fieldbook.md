@@ -1,6 +1,6 @@
 # APPN – GOBI M350 Fieldbook
 
-> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/GOBI/GOBI_M350_FieldBook.md).
+> **Locked revision 1.00** — published 2026-06-04. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/GOBI/GOBI_M350_FieldBook.md).
 >
 > **This document last changed in revision 1.00.**
 >

@@ -1,6 +1,6 @@
 # APPN Field Platforms Overview
 
-> **Locked revision 1.00** — published 2026-06-03. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/PlatformsOverview/Platforms_Overview.md).
+> **Locked revision 1.00** — published 2026-06-04. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/PlatformsOverview/Platforms_Overview.md).
 >
 > **This document last changed in revision 1.00.**
 >

@@ -8,7 +8,7 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-_Generated from `publish.yaml` on 2026-06-03 for revision 1.00._
+_Generated from `publish.yaml` on 2026-06-04 for revision 1.00._
 
 **Stages**
 
@@ -39,13 +39,13 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Data Folder Structure](Data-Folder-Structure) | Data Management | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [Processing Pipelines](Gryfn-Processing-Pipelines) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [M3M Processing Pipeline](M3M-Processing-Pipeline) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
-| [HiRes Processing Pipeline](HiRes-Processing-Pipeline) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
+| [HiRes Processing Pipeline](HiRes-Processing-Pipeline) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ | Method 2 is still being developed. |
 
 ## Summary
 
 - Documents tracked: **18**
-- Drafted: **14 / 18**
-- EWG feedback: **10 / 18**
-- Modified: **10 / 18**
-- Approved: **9 / 18**
-- Adopted: **13 / 18**
+- Drafted: **15 / 18**
+- EWG feedback: **11 / 18**
+- Modified: **11 / 18**
+- Approved: **10 / 18**
+- Adopted: **14 / 18**
