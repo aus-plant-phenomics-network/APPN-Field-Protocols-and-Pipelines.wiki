@@ -1,6 +1,6 @@
 # Ground-Based Phenotyping and Environmental Platforms
 
-> **Locked revision 1.00** — published 2026-06-04. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/PhenotypingAndEnvironmental/Ground_Phenotyping_and_Environmental.md).
+> **Locked revision 1.00** — published 2026-06-05. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/PhenotypingAndEnvironmental/Ground_Phenotyping_and_Environmental.md).
 >
 > **This document last changed in revision 1.00.**
 >
