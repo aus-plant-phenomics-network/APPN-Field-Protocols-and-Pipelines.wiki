@@ -1,8 +1,8 @@
 # APPN – CALViS Fieldbook
 
-> **Locked revision 1.00** — published 2026-06-05. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
+> **Locked revision 1.01** — published 2026-07-23. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
 >
-> **This document last changed in revision 1.00.**
+> **This document last changed in revision 1.01.**
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -137,7 +137,9 @@ analysis across APPN operations.
 
 > [!IMPORTANT]
 > Ensure that you apply for UAV flight approvals for locations and dates of
-> flights well in advance. Further planning documentation can be found in the
+> flights well in advance. Always use the **latest version** of the
+> [GRYFN Flight Calculator](https://gryfn.gitbook.io/gryfn-operations/operations/flight-planning/flight-planning-calculator)
+> when planning flights. Further planning documentation can be found in the
 > [IF1200 manual](https://docs.inspiredflight.com/inspired-documentation/products/aircraft/if1200/if1200-manual).
 
 1. Using a GPS survey system (Emlid, Trimble…) or a GIS software, create a
@@ -156,6 +158,7 @@ analysis across APPN operations.
    at the top of the IF1200. Alternatively, connect a Ground Control station
    directly to the IF1200 via the Herelink hotspot
    ([follow steps here](https://docs.inspiredflight.com/inspired-documentation/products/aircraft/if1200/operating-the-aircraft/wireless-connection-to-ground-station)).
+
 
 > [!IMPORTANT]
 > A USB-C to USB-C cable will **not** work for the QGC <-> IF1200 connection
@@ -205,8 +208,11 @@ analysis across APPN operations.
      cause a visibly less smooth trajectory.
    - Altitude and speed will be tested and recommended from APEx results.
    - Ensure the frame period is at a minimum of 20% oversampling, the side
-     overlap is > 40% for the SWIR sensor, and the *turnaround distance* is
-     2× flight speed (> 3× at > 6 m/s).
+     overlap is > 30% for the SWIR sensor (> 40% for the VNIR), and the
+     *turnaround distance* is 2× flight speed (> 3× at > 6 m/s). See the
+     note under the
+     [Standard Mission Parameters](#standard-mission-parameters) table
+     for why the SWIR sensor is used to set the side overlap.
 7. Ensure flight lines are in the direction of planting (GRYFN).
 
 > [!NOTE]
@@ -229,6 +235,15 @@ analysis across APPN operations.
 | Type 2                | Plant breeding experiments (inter-plot differences)                  |      50      |     3.2     | 5.09 (30% oversampling)  | 6.56 (30% oversampling)  |                     13                     |
 | Type 3                | Large landscape measurements (strip trials, hyperspectral transects) |      80      |     5.1     | 5.11 (30% oversampling)  | 6.59 (30% oversampling)  |                     21                     |
 
+> [!NOTE]
+> **Side overlap is planned from the SWIR sensor.** The SWIR has a
+> narrower swath than the VNIR at the same altitude, making it the
+> limiting sensor for flight-line spacing — CALViS carries no RGB frame
+> camera, so the hyperspectral sensors govern the plan. Setting > 30%
+> side overlap on the SWIR in the GRYFN flight calculator automatically
+> gives > 40% on the wider VNIR swath. Planning from the VNIR instead
+> would leave gaps in SWIR coverage between adjacent flight lines.
+
 ---
 
 ## Onsite Preflight Operations
@@ -238,7 +253,7 @@ analysis across APPN operations.
    speed over **5 m/s (~18 km/h)** should be recorded. Try to ensure the
    sun is ±20° of solar noon, approximately 2 hours before or after noon
    (**however**, this will depend on time of year and latitude — please
-   check [here](https://gml.noaa.gov/grad/solcalc/) if unsure).
+   check [here](https://www.suncalc.org/#/-30.3252,149.7855,9/2026.06.10/14:23/1/3) if unsure).
 
    > [!NOTE]
    > **To be confirmed by in-field testing:** solar noon is a moving target,
@@ -380,7 +395,7 @@ analysis across APPN operations.
      in the spectral dimension. For exposure setting the spectral graph
      should be the main focus, and the X-hair toggle at the top of the
      screen may be useful for selecting a brightly lit part of the scene.
-     Counts are on the y-axis with a max of 65,000, so 95% ≈ 61,750 counts.
+     For SWIR, counts are on the y-axis with a max of 65,000, so 95% ≈ 61,750 counts. For VNIR, counts are on the y-axis with a max of 4095 so 95% ≈ 3890 counts
      HSinsight works similarly, though it measures in intensity and so ~95%
      can be set directly.
    - [Example](https://www.youtube.com/watch?v=8DAJToJKQhw).
@@ -456,7 +471,7 @@ analysis across APPN operations.
    mission start.
 7. Perform a dynamic alignment procedure outside the polygon (a figure-8 and
    back-and-forth manoeuvre at take-off and landing) at a recommended speed
-   of **5 m/s**.
+   of **6 m/s**.
 8. Enable autonomous mission.
 9. Monitor UAV battery voltage/percentage in flight.
 10. Upon completion of mission, return the aircraft to **Position** flight

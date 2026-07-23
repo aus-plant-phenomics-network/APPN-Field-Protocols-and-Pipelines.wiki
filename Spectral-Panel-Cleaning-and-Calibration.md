@@ -1,6 +1,6 @@
 # Spectral Panel Cleaning and Calibration
 
-> **Locked revision 1.00** — published 2026-06-05. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/QA/SpectralPanel/Spectral_Panel_Cleaning_and_Calibration.md).
+> **Locked revision 1.01** — published 2026-07-23. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/QA/SpectralPanel/Spectral_Panel_Cleaning_and_Calibration.md).
 >
 > **This document last changed in revision 1.00.**
 >

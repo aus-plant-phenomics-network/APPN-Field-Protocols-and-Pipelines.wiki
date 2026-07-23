@@ -1,6 +1,6 @@
 # M3M Fieldbook
 
-> **Locked revision 1.00** — published 2026-06-05. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/M3M/M3M_FieldBook.md).
+> **Locked revision 1.01** — published 2026-07-23. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/M3M/M3M_FieldBook.md).
 >
 > **This document last changed in revision 1.00.**
 >

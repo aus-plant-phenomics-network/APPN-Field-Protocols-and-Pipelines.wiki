@@ -8,7 +8,7 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-_Generated from `publish.yaml` on 2026-06-05 for revision 1.00._
+_Generated from `publish.yaml` on 2026-07-23 for revision 1.01._
 
 **Stages**
 
@@ -24,11 +24,11 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |
 | [Platforms Overview](Platforms-Overview) | Background | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ✅ |  |
 | [QC and Reporting](QC-and-Reporting) | Background | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ✅ | Background document - not a protocol. No Approval needed |
-| [Standard Data Products](Standard-Data-Products) | Background | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ✅ | Background document - not a protocol |
+| [Standard Data Products](Standard-Data-Products) | Background | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ✅ | Background document - not a protocol |
 | [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Background | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ✅ | Placeholder — formal protocols TBD |
-| [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [M3M Fieldbook](M3M-Fieldbook) | Sensor Fieldbooks | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [Standard Flight Procedure](Standard-Flight) | Flight Design | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
@@ -37,7 +37,7 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Spectral Panel Cleaning and Calibration](Spectral-Panel-Cleaning-and-Calibration) | Quality Assurance | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [Plot Delineation](Plot-Delineation) | Plot Protocols | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ | The three delineation methods are still being cross-validated. |
 | [Data Folder Structure](Data-Folder-Structure) | Data Management | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| [Processing Pipelines](Gryfn-Processing-Pipelines) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [Processing Pipelines](Gryfn-Processing-Pipelines) | Processing & Data Products | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [M3M Processing Pipeline](M3M-Processing-Pipeline) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [HiRes Processing Pipeline](HiRes-Processing-Pipeline) | Processing & Data Products | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ | Method 2 is still being developed. |
 

@@ -1,8 +1,8 @@
 # Standard Data Products
 
-> **Locked revision 1.00** — published 2026-06-05. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/StandardDataProducts/Standard_Data_Products.md).
+> **Locked revision 1.01** — published 2026-07-23. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/StandardDataProducts/Standard_Data_Products.md).
 >
-> **This document last changed in revision 1.00.**
+> **This document last changed in revision 1.01.**
 >
 > **Field EWG review status:** ✅ Drafted · ⬜ EWG feedback · ⬜ Modified · ⬜ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 
@@ -72,4 +72,4 @@ routinely generate multi-GB datasets.*
 
 | Product | Description | Typical resolution | Typical file size *(indicative)* | Format | Software compatibility |
 |---|---|---|---|---|---|
-| RGB Orthomosaic | High-resolution RGB orthorectified mosaic | ~0.6 cm (fixed) | ~30–70 MB per image (image every ~2 s by default) | GeoTIFF (`.tif`) | QGIS, ArcGIS, GDAL |
+| RGB Orthomosaic | High-resolution RGB orthorectified mosaic | Use Gryfn flight calculator | ~30–70 MB per image (image every ~2 s by default) | GeoTIFF (`.tif`) | QGIS, ArcGIS, GDAL |
