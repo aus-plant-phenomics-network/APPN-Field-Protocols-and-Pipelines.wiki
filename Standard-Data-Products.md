@@ -1,6 +1,6 @@
 # Standard Data Products
 
-> **Locked revision 1.01** — published 2026-07-23. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/StandardDataProducts/Standard_Data_Products.md).
+> **Locked revision 1.01** — published 2026-08-11. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Background/StandardDataProducts/Standard_Data_Products.md).
 >
 > **This document last changed in revision 1.01.**
 >

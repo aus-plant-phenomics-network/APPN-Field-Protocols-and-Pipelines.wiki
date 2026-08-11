@@ -1,6 +1,6 @@
 # APPN – Hi-Res Fieldbook
 
-> **Locked revision 1.01** — published 2026-07-23. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/HIRES/HIRES_FieldBook.md).
+> **Locked revision 1.01** — published 2026-08-11. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/HIRES/HIRES_FieldBook.md).
 >
 > **This document last changed in revision 1.00.**
 >

@@ -8,7 +8,7 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-_Generated from `publish.yaml` on 2026-07-23 for revision 1.01._
+_Generated from `publish.yaml` on 2026-08-11 for revision 1.01._
 
 **Stages**
 

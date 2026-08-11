@@ -1,6 +1,6 @@
 # Standard Flight Procedure
 
-> **Locked revision 1.01** — published 2026-07-23. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
+> **Locked revision 1.01** — published 2026-08-11. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/FlightDesign/StandardFlight/Standard_Flight.md).
 >
 > **This document last changed in revision 1.00.**
 >
