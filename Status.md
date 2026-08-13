@@ -8,7 +8,7 @@
   <a href="M3M-Fieldbook"><img src="https://img.shields.io/badge/M3M-6f901e" alt="M3M" /></a>
 </p>
 
-_Generated from `publish.yaml` on 2026-08-11 for revision 1.01._
+_Generated from `publish.yaml` on 2026-08-13 for revision 1.02._
 
 **Stages**
 
@@ -27,13 +27,13 @@ Tick = stage complete. Update each page's `status:` list in [`publish.yaml`](htt
 | [Standard Data Products](Standard-Data-Products) | Background | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ✅ | Background document - not a protocol |
 | [Ground-Based Phenotyping and Environmental Platforms](Ground-Phenotyping-and-Environmental) | Background | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ⬜ | ⬜ | ⬜ | ✅ | Placeholder — formal protocols TBD |
 | [CALViS Fieldbook](CALViS-Fieldbook) | Sensor Fieldbooks | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | `1.01` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [GOBI M350 Fieldbook](GOBI-M350-Fieldbook) | Sensor Fieldbooks | `1.02` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [GOBI IF1200 Fieldbook](GOBI-IF1200-Fieldbook) | Sensor Fieldbooks | `1.02` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [M3M Fieldbook](M3M-Fieldbook) | Sensor Fieldbooks | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [HiRes Fieldbook](HiRes-Fieldbook) | Sensor Fieldbooks | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [Standard Flight Procedure](Standard-Flight) | Flight Design | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | [Validation Flight](Validation-Flight) | Flight Design | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-modified-yellowgreen" alt="status: modified" /></a> | ✅ | ✅ | ✅ | ⬜ | ⬜ | Being restructured as part of early-season APEx work. |
-| [QA Process](QA-Process) | Quality Assurance | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ | Positional thresholds and the spectral/LiDAR accuracy baselines are still being developed against APEx data. |
+| [QA Process](QA-Process) | Quality Assurance | `1.02` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ | Positional thresholds and the spectral/LiDAR accuracy baselines are still being developed against APEx data. |
 | [Spectral Panel Cleaning and Calibration](Spectral-Panel-Cleaning-and-Calibration) | Quality Assurance | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-not%20started-red" alt="status: not started" /></a> | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Current STUB- Draft being written |
 | [Plot Delineation](Plot-Delineation) | Plot Protocols | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ | The three delineation methods are still being cross-validated. |
 | [Data Folder Structure](Data-Folder-Structure) | Data Management | `1.00` | <a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> | ✅ | ✅ | ✅ | ✅ | ✅ |  |

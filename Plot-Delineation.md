@@ -1,6 +1,6 @@
 # APPN – Plot Delineation
 
-> **Locked revision 1.01** — published 2026-08-11. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/PlotProtocols/PlotDelineation/Plot_Delineation.md).
+> **Locked revision 1.02** — published 2026-08-13. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/PlotProtocols/PlotDelineation/Plot_Delineation.md).
 >
 > **This document last changed in revision 1.00.**
 >
