@@ -40,4 +40,4 @@
 - [Main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines)
 - [Gryfn Gitbook](https://gryfn.gitbook.io/)
 
-_Locked revision 1.02 — 2026-08-13_
+_Locked revision 1.03 — 2026-10-19_

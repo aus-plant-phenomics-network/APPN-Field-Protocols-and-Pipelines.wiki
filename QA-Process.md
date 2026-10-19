@@ -1,8 +1,8 @@
 # APPN – Aerial Data QC Protocols
 
-> **Locked revision 1.02** — published 2026-08-13. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/QA/QAprocess/AerialDataQC.md).
+> **Locked revision 1.03** — published 2026-10-19. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/QA/QAprocess/AerialDataQC.md).
 >
-> **This document last changed in revision 1.02.**
+> **This document last changed in revision 1.03.**
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
 

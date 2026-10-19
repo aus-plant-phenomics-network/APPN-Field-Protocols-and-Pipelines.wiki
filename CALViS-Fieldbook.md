@@ -1,6 +1,6 @@
 # APPN – CALViS Fieldbook
 
-> **Locked revision 1.02** — published 2026-08-13. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
+> **Locked revision 1.03** — published 2026-10-19. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Sensors/CALVIS/CALViS_FieldBook.md).
 >
 > **This document last changed in revision 1.01.**
 >
