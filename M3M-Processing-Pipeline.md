@@ -1,6 +1,6 @@
 # M3M Processing Pipeline
 
-> **Locked revision 1.03** — published 2026-10-19. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Pipelines/M3MPipeline/M3M_Processing_Pipeline.md).
+> **Locked revision 1.04** — published 2026-11-25. Edit the working draft in the [main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/Protocols/Pipelines/M3MPipeline/M3M_Processing_Pipeline.md).
 >
 > **This document last changed in revision 1.00.**
 >
