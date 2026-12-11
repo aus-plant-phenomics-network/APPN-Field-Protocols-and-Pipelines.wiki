@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Document status](Status)
 - [Changelog](Changelog)
+- [Versions & DOIs](Versions)
 
 ### Background
 - [Platforms Overview](Platforms-Overview)
@@ -41,3 +42,5 @@
 - [Gryfn Gitbook](https://gryfn.gitbook.io/)
 
 _Locked revision 1.04 — 2026-11-25_
+
+<a href="https://doi.org/10.82979/appn.mht4d-06x71"><img src="https://img.shields.io/badge/DOI-10.82979%2Fappn.mht4d--06x71-blue" alt="DOI 10.82979/appn.mht4d-06x71" /></a>

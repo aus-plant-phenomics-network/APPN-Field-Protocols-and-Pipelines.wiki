@@ -5,8 +5,10 @@
 > **This document last changed in revision 1.04.**
 >
 > **Field EWG review status:** ✅ Drafted · ✅ EWG feedback · ✅ Modified · ✅ Approved · ✅ Adopted &nbsp;·&nbsp; [Full tracker](Status)
+>
+> **Cite:** Burrell, A. L., Salter, W. T., Harwood, R., et al. (2026). *APPN Field Standard Operating Procedures and Pipelines* (Rev 1.04). Australian Plant Phenomics Network. https://doi.org/10.82979/appn.mht4d-06x71 &nbsp;·&nbsp; [How to cite](Home#-how-to-cite) · [All versions](Versions)
 
-<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a></p>
+<p align="center"><a href="Status"><img src="https://img.shields.io/badge/status-adopted-brightgreen" alt="status: adopted" /></a> <a href="https://doi.org/10.82979/appn.mht4d-06x71"><img src="https://img.shields.io/badge/DOI-10.82979%2Fappn.mht4d--06x71-blue" alt="DOI 10.82979/appn.mht4d-06x71" /></a></p>
 <p align="center">
   <img src="https://img.shields.io/badge/CALViS-555555" alt="CALViS (current)" />
   <a href="GOBI-M350-Fieldbook"><img src="https://img.shields.io/badge/GOBI%20(M350)-6f901e" alt="GOBI (M350)" /></a>

@@ -112,12 +112,31 @@ APPN strongly encourages:
 
 ## 🌿 How to Cite
 
-If you use these SOPs, please cite the revision you followed. The author list
-and release metadata are maintained in
-[`CITATION.cff`](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/CITATION.cff);
-use **Cite this repository** on the
-[main repository](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines)
-page to copy the citation as APA or BibTeX.
+<!-- Replaced by Scripts/publish_to_wiki.py with the DOI badge, APA and
+     BibTeX built from CITATION.cff and the `doi:` block in publish.yaml. -->
+<p align="center"><a href="https://doi.org/10.82979/appn.mht4d-06x71"><img src="https://img.shields.io/badge/DOI-10.82979%2Fappn.mht4d--06x71-blue" alt="DOI 10.82979/appn.mht4d-06x71" /></a></p>
+
+If you use these SOPs, please cite them with the DOI below. The DOI [10.82979/appn.mht4d-06x71](https://doi.org/10.82979/appn.mht4d-06x71) always resolves to the latest revision; to cite the exact revision you followed, use its version DOI from the [Versions](Versions) page.
+
+**APA**
+
+> Burrell, A. L., Salter, W. T., Harwood, R., Callow, N., Campbell, D., Cassidy, C., Chapman, S., Chotirosniramit, W., Collyer, B., De Faveri, J., Denlay, M., Garnett, T., Grbovic, Z., Hennekam, M. E., Khan, H. A., Neupane, B., Pullanagari, R., Rendell, M. J., Renones, F. A., … Wang, Y. (2026). *APPN Field Standard Operating Procedures and Pipelines* (Rev 1.04). Australian Plant Phenomics Network. https://doi.org/10.82979/appn.mht4d-06x71
+
+**BibTeX**
+
+```bibtex
+@misc{appn_field_sops,
+  author    = {Burrell, Arden L. and Salter, William T. and Harwood, Richard and Callow, Nik and Campbell, Dillon and Cassidy, Connor and Chapman, Scott and Chotirosniramit, Warin and Collyer, Bryn and De Faveri, Joanne and Denlay, Marnie and Garnett, Trevor and Grbovic, Zeljana and Hennekam, Molly Ellis and Khan, Hammad A. and Neupane, Bipul and Pullanagari, Reddy and Rendell, Matthew J. and Renones, Franco A. and Sharma, Neelesh and Smith, Daniel T. and Taghadosi, Mohammad Mahdi and Wang, Yeniu Mickey and Wang, Yue},
+  title     = {APPN Field Standard Operating Procedures and Pipelines},
+  year      = {2026},
+  version   = {1.04},
+  publisher = {Australian Plant Phenomics Network},
+  doi       = {10.82979/appn.mht4d-06x71},
+  url       = {https://doi.org/10.82979/appn.mht4d-06x71}
+}
+```
+
+The author list and release metadata are maintained in [`CITATION.cff`](https://github.com/aus-plant-phenomics-network/APPN-Field-Protocols-and-Pipelines/blob/main/CITATION.cff).
 
 ## 🌿 Licensing
 
@@ -133,6 +152,7 @@ reproducible, and trusted plant phenomics data._
 
 - 📋 **[Document review status](Status)** — Field EWG progress tracker for every protocol.
 - 📝 **[Changelog](Changelog)** — notable changes in each revision of the suite.
+- 🔖 **[Versions & DOIs](Versions)** — every locked revision with its DOI, release and PDFs.
 
 ### Background
 
